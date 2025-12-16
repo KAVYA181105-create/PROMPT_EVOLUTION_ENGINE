@@ -1,0 +1,28 @@
+{
+  "name": "promptevolutionengine",
+  "version": "1.0.0",
+  "description": "A lightweight desktop web app to store, tag, rate, and optimize AI prompts automatically with C++ backend and Node.js integration",
+  "main": "node_backend/server.js",
+  "scripts": {
+    "start": "node node_backend/server.js",
+    "dev": "node node_backend/server.js",
+    "compile-cpp": "cd backend && g++ -std=c++17 main.cpp PerformanceAnalyzer.cpp Prompt.cpp Tag.cpp -o main",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "prompts",
+    "optimization",
+    "cpp",
+    "nodejs",
+    "evolution"
+  ],
+  "author": "Prompt Evolution Engine Team",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "openai": "^6.5.0"
+  }
+}
